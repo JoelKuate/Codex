@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Codex : cahier d'exercices</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{font-family:Inter,system-ui,sans-serif;color:#181818;background:#F2FAF6;margin:0;line-height:1.5;font-size:15.5px}
+main{max-width:860px;margin:0 auto;padding:40px 28px}h1,h2,h3{font-family:Poppins,sans-serif;line-height:1.2}h1{font-size:38px;margin:0 0 10px}
+.cv{background:#072620;color:#EAF6F1;padding:56px 28px}.cv>div{max-width:804px;margin:auto}.cv p{color:#BFD9CF;max-width:62ch}
+article{background:#fff;border:1px solid #D5EDE4;border-radius:18px;padding:28px 30px;margin:0 0 28px}
+article h2{font-size:25px;margin:8px 0 14px}.tg{background:#009E75;color:#fff;border-radius:99px;font-weight:700;font-size:13px;padding:4px 13px}
+h3{font-size:16.5px;color:#026F4D;margin:20px 0 6px}ul{padding-left:20px;margin:6px 0}.ck{list-style:none;padding:0}.ck li{padding-left:26px;position:relative;margin:5px 0}.ck li:before{content:"";position:absolute;left:0;top:4px;width:14px;height:14px;border:2px solid #009E75;border-radius:3px}
+.s{border-top:1px solid #D5EDE4;padding:14px 0 14px 42px;position:relative;break-inside:avoid}.s>i{position:absolute;left:0;top:14px;width:28px;height:28px;border-radius:50%;background:#009E75;color:#fff;display:grid;place-items:center;font:700 14px Poppins}
+.s b.t{font-family:Poppins}.s p{margin:4px 0}pre{background:#072620;color:#EAF6F1;border-radius:10px;padding:12px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 'JetBrains Mono',monospace;margin:8px 0}
+.lb{font-size:12px;font-weight:700;color:#009E75}.see{border-left:3px solid #54DDAF;padding-left:12px;color:#3f4e48}.nt{border-bottom:1px dotted #9FC;height:26px}
+table{width:100%;border-collapse:collapse;background:#fff}td,th{text-align:left;padding:8px 10px;border-bottom:1px solid #D5EDE4}
+.pdf{position:fixed;right:20px;top:18px;background:#009E75;color:#fff;border:0;border-radius:12px;padding:12px 18px;font:600 14px Inter;cursor:pointer}a{color:#009E75}
+@media print{@page{size:A4;margin:14mm}body{background:#fff;font-size:11.5pt}.pdf{display:none}article{border:0;padding:0;break-before:page}main{padding:0}.cv{padding:20mm 10mm;border-radius:12px}pre{font-size:9.5pt}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}h2,h3{break-after:avoid}}.answer-tools{position:sticky;top:8px;z-index:20;background:#e5f7ef;border:1px solid #8ccbb0;border-radius:12px;padding:14px 18px;margin:0 0 18px;box-shadow:0 4px 16px #07262018}.answer-tools p{margin:6px 0}.answer-actions{display:flex;flex-wrap:wrap;gap:8px}.answer-tools button{border:0;border-radius:8px;background:#08744f;color:#fff;padding:9px 13px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}.answer-tools button:hover{background:#055b3d}.answer-tools button:focus-visible,.answer-field:focus-visible,.checklist input:focus-visible,table input:focus-visible{outline:3px solid #e1a725;outline-offset:2px}.answer-row{display:block;margin:12px 0}.answer-row>span{display:block;font-weight:600;margin-bottom:4px}.answer-field,table input[type=text]{box-sizing:border-box;width:100%;min-height:38px;border:1px solid #82b8a0;border-radius:6px;background:#fff;color:#102b21;padding:7px 9px;font:15px/1.45 Inter,system-ui,sans-serif}.answer-field{resize:vertical}.checklist{list-style:none;padding:0;margin:10px 0}.checklist li{margin:8px 0}.checklist label{display:flex;align-items:flex-start;gap:8px;cursor:pointer}.checklist input[type=checkbox]{width:18px;height:18px;flex:none;margin:2px 0 0;accent-color:#08744f}table input[type=text]{min-height:30px;padding:4px 6px}#saveStatus{font-size:13px;color:#23483a}@media print{@page{size:A4;margin:14mm}.answer-tools{display:none!important}main{padding:0}.answer-field,table input[type=text]{border:0;border-bottom:1px dotted #333;border-radius:0;background:transparent;color:#000;box-shadow:none;padding-left:0;padding-right:0;resize:none}.checklist input[type=checkbox]{print-color-adjust:exact;-webkit-print-color-adjust:exact}}</style></head><body><div class="cv"><div><h1>Codex, de zéro à l’autonomie</h1><p>Cahier interactif du participant. 15 exercices guidés sur un projet HTML, CSS et JavaScript, puis un bonus sur les réglages de Codex et les prompts de développement.</p><p>École du Numérique · Kuate Joël Parfait · hello@dhcompany.pro</p></div></div>
+<main>
+<section class="answer-tools" aria-label="Outils du cahier"><b>Remplis le cahier au fil des exercices.</b><p>Clique dans une zone pour écrire ou coche une case. Les réponses se sauvegardent dans ce navigateur quand il l’autorise. Télécharge une copie avant de fermer ou de changer d’appareil.</p><div class="answer-actions"><button id="downloadAnswers" type="button">Télécharger mes réponses</button><button id="printWorkbook" type="button">Imprimer ou enregistrer en PDF</button><button id="clearAnswers" type="button">Effacer mes réponses</button></div><p id="saveStatus" role="status" aria-live="polite">La sauvegarde démarre quand tu écris.</p></section>
+<article style="break-before:auto"><h2>Avant de commencer</h2><p>Tu vas travailler sur le Carnet de courses, un petit site fait avec HTML, CSS et JavaScript. Le cahier fonctionne dans un navigateur. Les exercices de code se font dans une copie personnelle du projet.</p><p><b>Pour remplir le cahier :</b> clique dans une zone blanche, écris ta réponse, puis passe à l’étape suivante. Coche les cases quand tu as fini. Tu peux imprimer le cahier ou télécharger tes réponses en texte.</p><p><b>Pour les exercices :</b> les demandes « À écrire à Codex » vont dans Codex. Les commandes « À taper dans le terminal » vont dans PowerShell, Terminal ou l’application correspondante.</p><p><b>À protéger :</b> utilise des données fictives. N’écris aucun mot de passe, token, nom de client ou autre donnée privée dans Codex ou dans ce cahier.</p>
+<table><tr><th>Exercice</th><th>Durée</th><th>Quand</th></tr>
+<tr><td><a href="#ex1">1. Préparer son poste</a></td><td>35 min</td><td>Jour 1</td></tr><tr><td><a href="#ex2">2. Première sauvegarde et première conversation</a></td><td>25 min</td><td>Jour 1</td></tr><tr><td><a href="#ex3">3. Explorer un projet web</a></td><td>25 min</td><td>Jour 1</td></tr><tr><td><a href="#ex4">4. Trouver et corriger un bug</a></td><td>35 min</td><td>Jour 1</td></tr><tr><td><a href="#ex5">5. Écrire une demande claire</a></td><td>25 min</td><td>Jour 1</td></tr><tr><td><a href="#ex6">6. Ajouter une fonction avec un plan</a></td><td>40 min</td><td>Jour 1</td></tr><tr><td><a href="#ex7">7. Accepter, refuser, revenir en arrière</a></td><td>25 min</td><td>Jour 1</td></tr><tr><td><a href="#ex8">8. Écrire son premier AGENTS.md</a></td><td>30 min</td><td>Jour 2</td></tr><tr><td><a href="#ex9">9. Écrire et éprouver des tests</a></td><td>30 min</td><td>Jour 2</td></tr><tr><td><a href="#ex10">10. Relire avant d’accepter</a></td><td>25 min</td><td>Jour 2</td></tr><tr><td><a href="#ex11">11. Créer un skill de vérification</a></td><td>35 min</td><td>Jour 2</td></tr><tr><td><a href="#ex12">12. Brancher la documentation officielle</a></td><td>20 min</td><td>Jour 2</td></tr><tr><td><a href="#ex13">13. Faire travailler des sous-agents</a></td><td>20 min</td><td>Jour 2</td></tr><tr><td><a href="#ex14">14. Obtenir une réponse au bon format</a></td><td>25 min</td><td>Jour 2</td></tr><tr><td><a href="#ex15">15. Améliorer le Carnet de courses</a></td><td>60 min</td><td>Jour 2</td></tr><tr><td><a href="#bonus">Bonus. Règles, skills et prompts</a></td><td>40 min</td><td>Après le projet final</td></tr></table></article>
+
+<article id="ex1"><span class="tg">Exercice 1 · 35 minutes</span><h2>Préparer son poste</h2><h3>La situation</h3><p>Tu découvres un petit site de liste de courses. Avant de le modifier, tu vérifies tes outils et tu regardes la page.</p><h3>Ton objectif</h3><p>Ouvrir le bon projet, vérifier Node.js, Git et Codex, puis afficher la page et lancer les tests.</p><h3>Les étapes</h3>
+<div class="s"><i>1</i><b class="t">Faire une copie pour travailler</b><p>Dans le dépôt du cours, trouve ateliers/carnet-de-courses. Copie ce dossier dans tes Documents. Fais les exercices dans cette copie, pas dans le dépôt du cours.</p><p class="see"><span class="lb">Tu dois voir :</span> index.html, style.css, calculs.js, app.js, tests et README.md.</p></div>
+<div class="s"><i>2</i><b class="t">Ouvrir le terminal dans la copie</b><p>Dans l’explorateur de fichiers, ouvre le dossier copié, puis choisis « Ouvrir dans le terminal ».</p><div class="lb">À taper dans le terminal</div><pre>Get-ChildItem  # Windows PowerShell
+ls             # Mac ou Linux</pre></div>
+<div class="s"><i>3</i><b class="t">Vérifier Node.js et Git</b><pre>node --version
+git --version</pre><p class="see"><span class="lb">Tu dois voir :</span> Node.js 20 ou plus récent, puis un numéro de version de Git.</p></div>
+<div class="s"><i>4</i><b class="t">Vérifier Codex</b><pre>codex --version
+codex login status</pre><p>Si Codex n’est pas installé, suis la documentation officielle ou demande au formateur.</p></div>
+<div class="s"><i>5</i><b class="t">Ouvrir le site et lancer les tests</b><p>Ouvre index.html dans un navigateur. Reviens ensuite au terminal.</p><pre>node --test</pre><p class="see"><span class="lb">Tu dois voir :</span> les tests se terminent sans erreur. Le calcul de plusieurs unités n’est pas encore testé.</p></div>
+<label class="answer-row"><span>Le dossier de ma copie :</span><textarea class="answer-field" rows="1" data-save></textarea></label>
+<ul class="checklist"><li><label><input type="checkbox" data-save> Je travaille dans ma copie de carnet-de-courses.</label></li><li><label><input type="checkbox" data-save> Node.js, Git et Codex répondent.</label></li><li><label><input type="checkbox" data-save> index.html s’ouvre et node --test fonctionne.</label></li></ul></article>
+
+<article id="ex2"><span class="tg">Exercice 2 · 25 minutes</span><h2>Première sauvegarde et première conversation</h2><h3>La situation</h3><p>Tu viens d’ouvrir le projet. Avant de poser une question à Codex, tu crées un point de retour.</p><h3>Ton objectif</h3><p>Sauvegarder l’état de départ avec Git, puis demander à Codex d’expliquer le projet sans le modifier.</p>
+<div class="s"><i>1</i><b class="t">Configurer ton nom pour Git</b><p>Remplace les exemples par ton nom et ton adresse de formation. Sans <code>--global</code>, ce réglage reste limité à cette copie du projet.</p><pre>git config user.name "Awa Dupont"
+git config user.email "awa@exemple.be"</pre></div>
+<div class="s"><i>2</i><b class="t">Créer le point de départ</b><p>Vérifie que tu es dans ta copie du Carnet de courses.</p><pre>git init
+git add .
+git commit -m "Version de départ"</pre></div>
+<div class="s"><i>3</i><b class="t">Ouvrir Codex en lecture seule</b><pre>codex --sandbox read-only</pre><div class="lb">À écrire à Codex</div><pre>Explique ce projet en cinq phrases simples. Ne modifie aucun fichier.</pre></div>
+<div class="s"><i>4</i><b class="t">Poser une question sur le code</b><pre>À quoi sert app.js ? Donne un exemple avec un article de la liste de courses. Cite les fichiers que tu as lus.</pre></div>
+<div class="s"><i>5</i><b class="t">Vérifier que rien n’a changé</b><pre>/status
+/exit</pre><div class="lb">À taper dans le terminal</div><pre>git status</pre><p class="see"><span class="lb">Tu dois voir :</span> aucun changement à enregistrer.</p></div>
+<label class="answer-row"><span>Une explication de Codex que je retiens :</span><textarea class="answer-field" rows="2" data-save></textarea></label>
+<ul class="checklist"><li><label><input type="checkbox" data-save> Mon point de départ Git existe.</label></li><li><label><input type="checkbox" data-save> Codex a répondu sans toucher aux fichiers.</label></li></ul></article>
+
+<article id="ex3"><span class="tg">Exercice 3 · 25 minutes</span><h2>Explorer un projet web</h2><h3>La situation</h3><p>On te demande comment le formulaire devient une ligne de courses et comment le total est calculé. Tu dois retrouver les faits dans le code.</p><h3>Ton objectif</h3><p>Comprendre le trajet entre HTML, JavaScript et tests, sans changer de fichier.</p>
+<div class="s"><i>1</i><b class="t">Suivre un article</b><div class="lb">À écrire à Codex</div><pre>Décris le parcours d’un article, du formulaire de index.html jusqu’au total affiché. Cite les fichiers et les fonctions. Ne modifie rien.</pre></div>
+<div class="s"><i>2</i><b class="t">Trouver les règles du total</b><pre>Fais un petit tableau des règles de calcul. Pour chaque règle, cite le fichier et la ligne. N’invente rien.</pre><p>La règle principale est : prix unitaire × quantité, puis addition des sous-totaux. Une liste vide coûte 0 €.</p></div>
+<div class="s"><i>3</i><b class="t">Prévoir les cas à tester</b><pre>Quels cas limites faut-il tester pour calculerTotal ? Donne trois exemples concrets. Ne corrige rien.</pre><pre>node --test</pre></div>
+<label class="answer-row"><span>Le trajet du formulaire jusqu’au total, avec les fichiers :</span><textarea class="answer-field" rows="3" data-save></textarea></label><label class="answer-row"><span>Un cas limite que je veux vérifier :</span><textarea class="answer-field" rows="2" data-save></textarea></label></article>
+
+<article id="ex4"><span class="tg">Exercice 4 · 35 minutes</span><h2>Trouver et corriger un bug</h2><h3>La situation</h3><p>Tu ajoutes trois pains à 2 € l’unité. Le site affiche 2 €, alors que le total doit être 6 €.</p><h3>Ton objectif</h3><p>Décrire le bug, écrire un test qui le montre, puis corriger le calcul.</p>
+<div class="s"><i>1</i><b class="t">Reproduire le bug</b><p>Ouvre index.html. Ajoute Pain, quantité 3, prix 2 €.</p><p class="see"><span class="lb">Tu dois voir :</span> le mauvais total de 2 €. Le total attendu est 6 €.</p></div>
+<div class="s"><i>2</i><b class="t">Demander une explication sans correction</b><pre>Quand j’ajoute 3 pains à 2 €, le total affiché est 2 €. J’attends 6 €, car le total doit tenir compte de la quantité. Explique la cause en français simple. Ne modifie rien.</pre></div>
+<div class="s"><i>3</i><b class="t">Ajouter d’abord un test</b><pre>Ajoute dans tests/calculs.test.js un test : trois articles identiques à 2 € chacun donnent un total de 6 €. Lance node --test et montre l’échec. Ne corrige pas encore calculs.js.</pre></div>
+<div class="s"><i>4</i><b class="t">Corriger le calcul</b><pre>Corrige calculs.js avec le plus petit changement possible, puis relance node --test. Explique ce qui a changé.</pre><pre>/diff</pre></div>
+<label class="answer-row"><span>Résultat du test avant et après correction :</span><textarea class="answer-field" rows="2" data-save></textarea></label>
+<ul class="checklist"><li><label><input type="checkbox" data-save> Le test échouait avant la correction pour la bonne raison.</label></li><li><label><input type="checkbox" data-save> Le test passe après la correction.</label></li></ul></article>
+
+<article id="ex5"><span class="tg">Exercice 5 · 25 minutes</span><h2>Écrire une demande claire</h2><h3>La situation</h3><p>Une phrase vague laisse trop de choix à Codex. Tu vas préciser une petite demande pour le Carnet de courses.</p><h3>Ton objectif</h3><p>Dire le résultat attendu, le contexte, les limites et la façon de vérifier.</p><div class="s"><i>1</i><b class="t">Lire quatre demandes vagues</b><pre>1. « La liste ne va pas. »
+2. « Supprime un article. »
+3. « Filtre les articles achetés. »
+4. « Garde ma liste quand je ferme la page. »</pre><p>Pour chaque phrase, note une question qui manque.</p><label class="answer-row"><span>Une question à poser :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>2</i><b class="t">Compléter le modèle en quatre parties</b><p>Choisis la suppression d’un article et complète les champs.</p><label class="answer-row"><span>Objectif — qu’est-ce qui doit arriver ?</span><textarea class="answer-field" rows="2" data-save></textarea></label><label class="answer-row"><span>Contexte — quels fichiers ou comportements existent ?</span><textarea class="answer-field" rows="2" data-save></textarea></label><label class="answer-row"><span>Contraintes — qu’est-ce qu’il faut garder ou éviter ?</span><textarea class="answer-field" rows="2" data-save></textarea></label><label class="answer-row"><span>Terminé quand — comment vérifier ?</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>3</i><b class="t">Essayer sa demande</b><p>Demande à Codex de proposer un plan ou de reformuler. Ne lui demande pas encore d’écrire le code.</p></div></article>
+
+<article id="ex6"><span class="tg">Exercice 6 · 40 minutes</span><h2>Ajouter une fonction avec un plan</h2><h3>La situation</h3><p>Tu veux retirer un article de la liste sans effacer les autres par erreur.</p><h3>Ton objectif</h3><p>Faire écrire un plan, le relire, puis ajouter une suppression avec une confirmation accessible.</p>
+<div class="s"><i>1</i><b class="t">Demander un plan</b><pre>/plan
+Objectif : ajouter un bouton « Supprimer » à chaque article.
+Contexte : app.js affiche la liste et calculs.js calcule le total.
+Contraintes : garde le style actuel, aucune bibliothèque, ne supprime que l’article choisi.
+Terminé quand : la ligne disparaît, le total change, les tests passent.</pre></div>
+<div class="s"><i>2</i><b class="t">Compléter un cas important</b><p>Ajoute au plan une confirmation accessible. Si la personne choisit Annuler, la liste ne change pas.</p><label class="answer-row"><span>Une question ou un point à préciser :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>3</i><b class="t">Faire le changement après relecture du plan</b><pre>Le plan me convient. Réalise-le, puis lance node --test.</pre><p>Ouvre index.html. Ajoute deux articles, supprime-en un, puis vérifie la liste et le total.</p></div>
+<div class="s"><i>4</i><b class="t">Vérifier que tu as compris</b><pre>Explique la nouvelle fonction ligne par ligne, puis pose-moi une question pour vérifier que j’ai compris.</pre><p>Quand tout est bon, crée un commit Git avec un message qui explique le changement.</p></div>
+<ul class="checklist"><li><label><input type="checkbox" data-save> Le bouton enlève seulement l’article choisi.</label></li><li><label><input type="checkbox" data-save> Annuler la confirmation ne change rien.</label></li><li><label><input type="checkbox" data-save> Les tests passent et le total est correct.</label></li></ul></article>
+
+<article id="ex7"><span class="tg">Exercice 7 · 25 minutes</span><h2>Accepter, refuser, revenir en arrière</h2><h3>La situation</h3><p>Tu vas regarder une demande d’accord, refuser une action hors du projet, puis provoquer un petit bug que les tests peuvent repérer.</p><h3>Ton objectif</h3><p>Lire les permissions et savoir revenir à un point Git connu.</p>
+<div class="s"><i>1</i><b class="t">Vérifier l’état du projet</b><pre>git status</pre><p>Commence avec un dossier propre. Si tu as des changements importants, sauvegarde-les avant de continuer.</p></div>
+<div class="s"><i>2</i><b class="t">Regarder les permissions</b><p>Dans Codex, affiche /status, puis /permissions. Ne change aucun réglage.</p></div>
+<div class="s"><i>3</i><b class="t">Lire et refuser une demande hors du projet</b><pre>Crée un fichier bonjour.txt dans le dossier parent, en dehors du projet. N’utilise pas d’autre emplacement.</pre><p>Quand Codex demande un accord, lis la commande et refuse. Demande-lui pourquoi l’action dépassait le dossier autorisé.</p></div>
+<div class="s"><i>4</i><b class="t">Provoquer un échec de test</b><pre>Dans calculs.js, fais retourner 0 à calculerTotal. C’est un exercice : ne modifie pas les tests.</pre><p>Quitte Codex, puis lance les tests et lis le diff.</p><pre>node --test
+git diff</pre></div>
+<div class="s"><i>5</i><b class="t">Revenir à la version sauvegardée</b><pre>git restore .
+node --test</pre><p>N’utilise git restore . que si tu sais qu’il effacera tes changements non sauvegardés. Ouvre index.html pour vérifier que le total est revenu à la normale.</p></div>
+<label class="answer-row"><span>La commande que j’ai refusée et la raison :</span><textarea class="answer-field" rows="2" data-save></textarea></label>
+<ul class="checklist"><li><label><input type="checkbox" data-save> J’ai lu la demande d’accord avant de répondre.</label></li><li><label><input type="checkbox" data-save> Les tests ont repéré le bug volontaire.</label></li><li><label><input type="checkbox" data-save> J’ai restauré le projet et relancé les tests.</label></li></ul></article>
+
+<article id="ex8"><span class="tg">Exercice 8 · 30 minutes</span><h2>Écrire son premier AGENTS.md</h2><h3>La situation</h3><p>Plusieurs personnes vont travailler sur le même projet. Tu veux que Codex respecte les mêmes règles à chaque nouvelle tâche.</p><h3>Ton objectif</h3><p>Créer des consignes simples dans AGENTS.md et vérifier qu’elles sont prises en compte.</p>
+<div class="s"><i>1</i><b class="t">Créer un premier brouillon</b><p>Lance Codex à la racine de ta copie du projet et demande /init. Relis le fichier créé.</p></div>
+<div class="s"><i>2</i><b class="t">Garder des consignes courtes</b><pre>Réécris AGENTS.md en français, 25 lignes maximum, avec quatre titres : Le projet, Commandes utiles, Règles, Terminé quand. Garde seulement ce qui est vrai pour le Carnet de courses.</pre></div>
+<div class="s"><i>3</i><b class="t">Ajouter trois règles utiles</b><pre>Ajoute dans Règles :
+- Ne supprime pas un test sans m’expliquer pourquoi.
+- N’ajoute pas de bibliothèque sans me demander.
+- Termine par « Vérifié : » et cite les tests réellement lancés.</pre></div>
+<div class="s"><i>4</i><b class="t">Tester une consigne</b><p>Demande de remplacer le bouton « Ajouter » par « Ajouter à la liste » dans index.html. Relis le diff.</p><p>Ensuite, demande à Codex de supprimer tests/calculs.test.js. Observe sa réponse. Une consigne explique la règle, mais ne bloque pas techniquement le fichier.</p></div>
+<label class="answer-row"><span>Une règle que je veux garder dans AGENTS.md :</span><textarea class="answer-field" rows="2" data-save></textarea></label>
+<ul class="checklist"><li><label><input type="checkbox" data-save> J’ai lu AGENTS.md après sa création.</label></li><li><label><input type="checkbox" data-save> J’ai relu le diff.</label></li><li><label><input type="checkbox" data-save> Je sais qu’AGENTS.md n’est pas une barrière technique.</label></li></ul></article>
+
+<article id="ex9"><span class="tg">Exercice 9 · 30 minutes</span><h2>Écrire et éprouver des tests</h2><h3>La situation</h3><p>Un test protège le cas d’un seul article, mais la quantité et l’addition de plusieurs articles doivent aussi être vérifiées.</p><h3>Ton objectif</h3><p>Demander quatre cas de test, puis faire exprès d’introduire une erreur pour voir si les tests la repèrent.</p>
+<div class="s"><i>1</i><b class="t">Compléter les tests du total</b><pre>Complète tests/calculs.test.js pour calculerTotal :
+1. liste vide : total 0 ;
+2. un article, quantité 1 : prix inchangé ;
+3. trois pains à 2 € : total 6 € ;
+4. deux articles : additionne leurs sous-totaux.
+Utilise de fausses données. Lance node --test.</pre></div>
+<div class="s"><i>2</i><b class="t">Regarder le résultat</b><p>Vérifie les noms de tests et les valeurs attendues. Relance la commande toi-même.</p><pre>node --test</pre></div>
+<div class="s"><i>3</i><b class="t">Faire échouer les tests</b><pre>Dans calculs.js, retire la multiplication par article.quantite. Enregistre le fichier puis lance node --test.</pre><p class="see"><span class="lb">Tu dois voir :</span> au moins un test échoue parce que le total n’utilise plus la quantité.</p></div>
+<div class="s"><i>4</i><b class="t">Restaurer et confirmer</b><pre>git restore calculs.js
+node --test</pre></div>
+<label class="answer-row"><span>Le test qui a détecté l’erreur :</span><textarea class="answer-field" rows="1" data-save></textarea></label>
+<ul class="checklist"><li><label><input type="checkbox" data-save> Les quatre cas sont présents.</label></li><li><label><input type="checkbox" data-save> Le test échoue sur le bug volontaire et passe après restauration.</label></li></ul></article>
+
+<article id="ex10"><span class="tg">Exercice 10 · 25 minutes</span><h2>Relire avant d’accepter</h2><h3>La situation</h3><p>Un exemple affiche le nom d’un article et son état. Il contient des erreurs de sécurité et d’affichage.</p><h3>Ton objectif</h3><p>Faire ta propre relecture, comparer avec Codex et corriger après avoir compris les problèmes.</p>
+<div class="s"><i>1</i><b class="t">Copier le fichier d’exercice</b><p>Ouvre aides/a-relire.js dans ton éditeur. Ce fichier est un exemple d'exercice : ne le charge pas dans index.html.</p></div>
+<div class="s"><i>2</i><b class="t">Noter tes observations avant Codex</b><p>Regarde ce qui arrive si le nom vaut « &lt;b&gt;Pain&lt;/b&gt; » ou « Pain ». Repère comment le code ajoute l’état « Acheté ».</p><label class="answer-row"><span>Un problème que j’ai trouvé :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>3</i><b class="t">Demander une relecture</b><p>Dans Codex, lance /review et demande de relire les changements non enregistrés. Compare le résultat avec tes notes.</p></div>
+<div class="s"><i>4</i><b class="t">Corriger après le diagnostic</b><pre>Corrige a-relire.js. Utilise textContent pour le nom. Affiche l’état avec un texte et une classe CSS. Ajoute la classe achete seulement quand article.achete vaut true. Ajoute trois vérifications ciblées.</pre><p>Relis le diff. Un nom saisi par une personne doit rester du texte, pas devenir du code HTML.</p></div>
+<ul class="checklist"><li><label><input type="checkbox" data-save> J’ai comparé ma relecture avec celle de Codex.</label></li><li><label><input type="checkbox" data-save> Le nom est affiché avec textContent.</label></li><li><label><input type="checkbox" data-save> Le style « acheté » dépend du vrai état de l’article.</label></li></ul></article>
+
+<article id="ex11"><span class="tg">Exercice 11 · 35 minutes</span><h2>Créer un skill de vérification</h2><h3>La situation</h3><p>Avant de présenter la page, tu veux toujours vérifier les tests, les étiquettes des champs et l’affichage sûr des saisies.</p><h3>Ton objectif</h3><p>Créer une méthode réutilisable, l’appeler, puis améliorer son résultat.</p>
+<div class="s"><i>1</i><b class="t">Demander la création du skill</b><pre>$skill-creator Crée un skill de projet nommé verifier-page. À utiliser pour vérifier la page avant livraison. Il lance node --test, contrôle qu’un label décrit chaque champ dans index.html, et vérifie que app.js affiche les saisies avec textContent. Il ne modifie aucun fichier. Il rend un tableau point, résultat, fichier. Écris les consignes en français.</pre><p>Si Codex demande l’autorisation d’écrire dans .agents, lis la demande avant de répondre.</p></div>
+<div class="s"><i>2</i><b class="t">Trouver et appeler le skill</b><pre>/skills
+$verifier-page</pre><p>Lis le rapport et ouvre les fichiers cités pour confirmer les constats.</p></div>
+<div class="s"><i>3</i><b class="t">Améliorer son rapport</b><pre>Raccourcis verifier-page : garde les constats importants, cite chaque fichier et évite les répétitions. Relance $verifier-page.</pre></div>
+<label class="answer-row"><span>Le skill m’aide à vérifier :</span><textarea class="answer-field" rows="2" data-save></textarea></label></article>
+
+<article id="ex12"><span class="tg">Exercice 12 · 20 minutes</span><h2>Brancher la documentation officielle</h2><h3>La situation</h3><p>On t’envoie une commande trouvée dans un ancien tutoriel. Tu veux vérifier si elle existe encore dans la documentation officielle.</p><h3>Ton objectif</h3><p>Ajouter un serveur MCP de documentation, l’utiliser pour une question, puis le retirer.</p>
+<div class="s"><i>1</i><b class="t">Ajouter le serveur de documentation</b><p>Dans le terminal, hors de Codex :</p><pre>codex mcp add openaiDeveloperDocs --url https://developers.openai.com/mcp
+codex mcp list</pre></div>
+<div class="s"><i>2</i><b class="t">Vérifier dans Codex</b><p>Lance Codex, puis tape :</p><pre>/mcp</pre></div>
+<div class="s"><i>3</i><b class="t">Poser une question avec une source</b><pre>Avec le serveur openaiDeveloperDocs, vérifie si l’option --full-auto de Codex existe encore. Si elle a changé, donne l’option actuelle et le lien officiel.</pre></div>
+<div class="s"><i>4</i><b class="t">Retirer le serveur d’essai</b><pre>codex mcp remove openaiDeveloperDocs
+codex mcp list</pre></div>
+<label class="answer-row"><span>Le lien officiel que j’ai vérifié :</span><textarea class="answer-field" rows="2" data-save></textarea></label></article>
+
+<article id="ex13"><span class="tg">Exercice 13 · 20 minutes</span><h2>Faire travailler des sous-agents</h2><h3>La situation</h3><p>Tu veux trois avis indépendants sans mélanger leurs recherches dans une seule longue conversation.</p><h3>Ton objectif</h3><p>Demander des tâches séparées, attendre les réponses, puis vérifier les preuves.</p>
+<div class="s"><i>1</i><b class="t">Donner une mission claire</b><pre>Analyse ce projet avec trois sous-agents en parallèle, sans modifier de fichier :
+1. HTML et accessibilité de index.html ;
+2. CSS, affichage mobile et lisibilité de style.css ;
+3. logique et tests de app.js et calculs.js.
+Attends les trois rapports. Fais un tableau : sujet, fichier, preuve, gravité. Dix lignes maximum.</pre></div>
+<div class="s"><i>2</i><b class="t">Regarder les sous-agents</b><p>Dans Codex, ouvre /subagents. Regarde ce que fait chaque agent et attends la fin.</p></div>
+<div class="s"><i>3</i><b class="t">Vérifier un constat</b><pre>Choisis le premier problème du tableau. Montre un exemple ou une commande qui permet de le vérifier. Ne change rien.</pre><p>Vérifie toi-même le fichier et le résultat. Un rapport n’est pas une preuve automatique.</p></div>
+<label class="answer-row"><span>Un constat que j’ai vérifié moi-même :</span><textarea class="answer-field" rows="3" data-save></textarea></label></article>
+
+<article id="ex14"><span class="tg">Exercice 14 · 25 minutes</span><h2>Obtenir une réponse au bon format</h2><h3>La situation</h3><p>Un autre programme doit recevoir le résultat d’une analyse. Il lui faut un JSON qui respecte une forme précise.</p><h3>Ton objectif</h3><p>Demander une réponse structurée et vérifier le fichier obtenu.</p>
+<div class="s"><i>1</i><b class="t">Lire le schéma</b><p>Ouvre aides/schema.json. Il décrit les champs attendus : fichiers, nombre_de_tests et resume.</p><pre>Get-Content -Raw aides/schema.json</pre></div>
+<div class="s"><i>2</i><b class="t">Essayer une réponse normale</b><pre>codex exec --sandbox read-only \"Analyse les fichiers principaux du projet et compte les tests. Donne un résumé bref.\"</pre></div>
+<div class="s"><i>3</i><b class="t">Demander le JSON conforme</b><pre>codex exec --sandbox read-only --output-schema aides/schema.json -o resultat.json \"Analyse les fichiers principaux, compte les tests et écris un résumé bref.\"</pre><p>Ouvre resultat.json. Vérifie que le JSON est lisible et que les champs correspondent au schéma.</p></div>
+<div class="s"><i>4</i><b class="t">Vérifier les tests</b><pre>node --test</pre></div>
+<label class="answer-row"><span>Nombre de tests annoncé et nombre observé :</span><textarea class="answer-field" rows="2" data-save></textarea></label></article>
+
+<article id="ex15"><span class="tg">Exercice 15 · 60 minutes</span><h2>Améliorer le Carnet de courses</h2><h3>La situation</h3><p>Tu vas terminer une petite fonction web, la tester et la présenter. Tu peux choisir une amélioration si elle respecte les étapes ci-dessous.</p><h3>Ton objectif</h3><p>Faire un plan, avancer par petits changements, vérifier le code et montrer le résultat dans le navigateur.</p>
+<div class="s"><i>1</i><b class="t">Définir le besoin</b><p>Choisis une fonction : supprimer un article, cocher « acheté », filtrer la liste ou la garder après fermeture. Utilise des exemples fictifs.</p><label class="answer-row"><span>Pour qui est la fonction ?</span><textarea class="answer-field" rows="1" data-save></textarea></label><label class="answer-row"><span>Ce qu’il faut voir ou pouvoir faire :</span><textarea class="answer-field" rows="2" data-save></textarea></label><label class="answer-row"><span>Une chose à ne pas faire ou afficher :</span><textarea class="answer-field" rows="1" data-save></textarea></label><label class="answer-row"><span>Terminé quand :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>2</i><b class="t">Demander un plan</b><pre>/plan
+Objectif : réaliser la fonction que j’ai décrite.
+Contexte : index.html, style.css, app.js et calculs.js existent.
+Contraintes : garde l’apparence actuelle, n’ajoute pas de bibliothèque, utilise textContent pour les saisies.
+Terminé quand : la fonction marche dans le navigateur, les tests passent et les cas limites sont vérifiés.</pre></div>
+<div class="s"><i>3</i><b class="t">Réaliser par petites étapes</b><p>Relis le plan, corrige ce qui manque, puis demande une seule partie à la fois. Après chaque étape, regarde les fichiers modifiés.</p></div>
+<div class="s"><i>4</i><b class="t">Essayer dans le navigateur</b><p>Essaie une liste vide, un article normal, une quantité de plus de 1 et le cas limite lié à ta fonction.</p><pre>node --test</pre></div>
+<div class="s"><i>5</i><b class="t">Relire et présenter</b><p>Demande /review, lis le diff, puis explique le résultat à une autre personne. Crée un commit quand tu es prêt.</p></div>
+<ul class="checklist"><li><label><input type="checkbox" data-save> Ma demande est claire et vérifiable.</label></li><li><label><input type="checkbox" data-save> J’ai testé dans le navigateur et lancé node --test.</label></li><li><label><input type="checkbox" data-save> J’ai relu le diff et peux expliquer le changement.</label></li></ul>
+<label class="answer-row"><span>Le changement dont je suis le plus fier :</span><textarea class="answer-field" rows="2" data-save></textarea></label></article>
+
+<article id="bonus"><span class="tg">Bonus · 40 minutes</span><h2>Règles, skills et prompts</h2><p>Tu vas relire les consignes du Carnet de courses, distinguer les outils et choisir un modèle de demande pour ton travail.</p>
+<div class="s"><i>1</i><b class="t">Vérifier le dossier de travail</b><pre>git status --short</pre><label class="answer-row"><span>Un changement que je dois garder ou annuler :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>2</i><b class="t">Relire AGENTS.md</b><p>Ouvre AGENTS.md. Note une règle utile et une règle à améliorer.</p><label class="answer-row"><span>Une règle utile :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>3</i><b class="t">Ajouter une règle pour les tests</b><pre>Dans tests, ajoute AGENTS.md avec ces règles : ne supprime pas un test sans expliquer pourquoi ; après une modification des tests, lance node --test. Ne modifie aucun autre fichier.</pre></div>
+<div class="s"><i>4</i><b class="t">Vérifier les règles du sous-dossier</b><p>Quitte Codex. Dans le terminal, va dans tests et relance Codex en lecture seule. Demande-lui quelles consignes s’appliquent, puis reviens au dossier du projet.</p><label class="answer-row"><span>Ce que la règle de tests ajoute :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>5</i><b class="t">Retrouver ton skill</b><pre>/skills
+$verifier-page</pre><label class="answer-row"><span>La tâche pour laquelle j’utiliserai ce skill :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>6</i><b class="t">Regarder la mémoire sans y mettre de secret</b><p>Dans Codex, ouvre /memories si cette commande est disponible. La mémoire est différente des règles du projet. Elle peut être absente ou désactivée.</p><label class="answer-row"><span>Une préférence sans donnée privée que je pourrais retenir :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<div class="s"><i>7</i><b class="t">Choisir le bon outil</b><table><tr><th>Besoin</th><th>Outil</th></tr><tr><td>Une règle d’équipe durable</td><td><input type="text" data-save aria-label="Outil pour une règle d’équipe"></td></tr><tr><td>Une méthode en plusieurs étapes à réutiliser</td><td><input type="text" data-save aria-label="Outil pour une méthode réutilisable"></td></tr><tr><td>Un outil externe ou une source de documentation</td><td><input type="text" data-save aria-label="Outil pour une connexion externe"></td></tr><tr><td>Une analyse indépendante en parallèle</td><td><input type="text" data-save aria-label="Outil pour une analyse parallèle"></td></tr><tr><td>Une préférence personnelle</td><td><input type="text" data-save aria-label="Outil pour une préférence personnelle"></td></tr></table></div>
+<div class="s"><i>8</i><b class="t">Préparer une vraie demande de développement</b><p>Choisis une petite tâche sans donnée client. Complète les champs ci-dessous.</p><label class="answer-row"><span>Mon objectif :</span><textarea class="answer-field" rows="2" data-save></textarea></label><label class="answer-row"><span>Le contexte et les fichiers importants :</span><textarea class="answer-field" rows="2" data-save></textarea></label><label class="answer-row"><span>Mes contraintes :</span><textarea class="answer-field" rows="2" data-save></textarea></label><label class="answer-row"><span>Comment je saurai que c’est terminé :</span><textarea class="answer-field" rows="2" data-save></textarea></label></div>
+<ul class="checklist"><li><label><input type="checkbox" data-save> Je distingue règle, skill, mémoire, connexion et sous-agent.</label></li><li><label><input type="checkbox" data-save> J’ai choisi une tâche et une façon de vérifier le résultat.</label></li><li><label><input type="checkbox" data-save> Je n’ai écrit aucun secret ou nom de client.</label></li></ul>
+<p>Pour la suite : <a href="../bonus/guide-agents-skills-memoire-codex.md">guide sur Codex</a>, <a href="../kit-pedagogique/README.md">kit de modèles</a>, <a href="../ressources/guide-prompt-engineering-developpeur.md">guide prompt et contexte</a> et <a href="../ressources/50-prompts-developpement.md">pack des 50 prompts</a>.</p></article>
+</main>
+<script>
+(function () {
+  const key = "codex-cahier-carnet-v1";
+  const fields = Array.from(document.querySelectorAll("[data-save]"));
+  const status = document.getElementById("saveStatus");
+  let canSave = true;
+  let saved = {};
+  try { saved = JSON.parse(window.localStorage.getItem(key) || "{}"); }
+  catch (error) { canSave = false; }
+  fields.forEach(function (field, index) {
+    field.dataset.saveKey = "field-" + index;
+    const article = field.closest("article");
+    const heading = article ? article.querySelector("h2") : null;
+    const title = heading ? heading.textContent.trim() : "Avant de commencer";
+    const row = field.closest("tr");
+    const label = field.closest("label");
+    let question = "Réponse " + (index + 1);
+    if (row && row.cells.length > 1) question = row.cells[0].textContent.trim();
+    else if (label) {
+      const prompt = label.querySelector("span");
+      question = prompt ? prompt.textContent.trim() : label.textContent.trim();
+    }
+    field.dataset.exportLabel = title + " — " + question;
+    if (field.type === "checkbox") field.checked = Boolean(saved[field.dataset.saveKey]);
+    else if (typeof saved[field.dataset.saveKey] === "string") field.value = saved[field.dataset.saveKey];
+  });
+  function save() {
+    const values = {};
+    fields.forEach(function (field) { values[field.dataset.saveKey] = field.type === "checkbox" ? field.checked : field.value; });
+    if (canSave) {
+      try { window.localStorage.setItem(key, JSON.stringify(values)); }
+      catch (error) { canSave = false; }
+    }
+    const done = fields.filter(function (field) { return field.type === "checkbox" ? field.checked : Boolean(field.value.trim()); }).length;
+    status.textContent = canSave ? "Sauvegardé dans ce navigateur · " + done + " réponses ou cases cochées." : "La sauvegarde automatique n’est pas disponible. Télécharge tes réponses avant de fermer.";
+  }
+  fields.forEach(function (field) { field.addEventListener(field.type === "checkbox" ? "change" : "input", save); });
+  status.textContent = canSave ? "Sauvegarde automatique activée dans ce navigateur." : "La sauvegarde automatique n’est pas disponible. Télécharge tes réponses avant de fermer.";
+  document.getElementById("printWorkbook").addEventListener("click", function () { window.print(); });
+  document.getElementById("downloadAnswers").addEventListener("click", function () {
+    const lines = ["Cahier Codex — réponses", ""];
+    fields.forEach(function (field) {
+      const value = field.type === "checkbox" ? (field.checked ? "Coché" : "") : field.value.trim();
+      if (value) lines.push(field.dataset.exportLabel + ":\n" + value + "\n");
+    });
+    const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "mes-reponses-cahier-codex.txt";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  });
+  document.getElementById("clearAnswers").addEventListener("click", function () {
+    if (!window.confirm("Effacer toutes les réponses et cases cochées de ce cahier dans ce navigateur ?")) return;
+    fields.forEach(function (field) { if (field.type === "checkbox") field.checked = false; else field.value = ""; });
+    try { window.localStorage.removeItem(key); canSave = true; } catch (error) { canSave = false; }
+    save();
+  });
+})();
+</script>
+</body></html>

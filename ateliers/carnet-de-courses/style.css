@@ -1,0 +1,15 @@
+/* Couleurs et police de toute la page */
+body { font-family: system-ui, sans-serif; background: #f2faf6; color: #181818; margin: 0; }
+
+/* Une colonne centrée, lisible sur téléphone */
+main { max-width: 560px; margin: 2rem auto; padding: 1.5rem; background: white; border-radius: 16px; }
+
+/* Les champs passent à la ligne si l'écran est étroit */
+form { display: flex; flex-wrap: wrap; gap: .8rem; align-items: end; }
+label { display: grid; gap: .2rem; font-size: .9rem; }
+input { padding: .5rem; border: 1px solid #9fc9b8; border-radius: 8px; width: 9rem; }
+button { padding: .6rem 1rem; border: 0; border-radius: 8px; background: #026f4d; color: white; cursor: pointer; }
+
+/* Un article par ligne */
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; padding: .6rem 0; border-bottom: 1px solid #d5ede4; }

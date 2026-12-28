@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "fichiers": { "type": "array", "items": { "type": "string" } },
+    "nombre_de_tests": { "type": "integer" },
+    "resume": { "type": "string" }
+  },
+  "required": ["fichiers", "nombre_de_tests", "resume"],
+  "additionalProperties": false
+}

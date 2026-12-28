@@ -1,0 +1,17 @@
+# À copier dans .codex/rules/courses.rules
+
+# Interdire l'envoi du code vers Internet
+prefix_rule(
+    pattern = ["git", "push"],
+    decision = "forbidden",
+    justification = "Dans l'atelier, on n'envoie rien sur Internet.",
+    match = ["git push origin main"],
+    not_match = ["git status"],
+)
+
+# Demander avant chaque commit
+prefix_rule(
+    pattern = ["git", "commit"],
+    decision = "prompt",
+    justification = "Un humain valide chaque point de sauvegarde.",
+)

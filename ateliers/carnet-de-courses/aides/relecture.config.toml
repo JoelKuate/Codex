@@ -1,0 +1,5 @@
+# À copier dans ~/.codex/relecture.config.toml
+# Utilisation : codex --profile relecture
+sandbox_mode = "read-only"
+approval_policy = "on-request"
+model_reasoning_effort = "high"

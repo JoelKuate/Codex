@@ -1,0 +1,7 @@
+{
+  "hooks": {
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "node --test", "statusMessage": "Vérification des tests" } ] }
+    ]
+  }
+}
